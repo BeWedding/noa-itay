@@ -1688,3 +1688,27 @@ html body #rsvp-section .demo-notice { background: rgba(243,238,229,.94); border
 .couple-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 /* with photos, give back a little top space so short phones keep one station per screen */
 #countdown-section .invite-content:has(.couple-photos:not([hidden])) { padding-top: 1rem; }
+
+/* Optional notice from the event file (event.notice), e.g. a sales demo.
+   Above every layer, including the loader; never blocks a tap. */
+.page-notice {
+  position: fixed;
+  top: calc(0.55rem + env(safe-area-inset-top, 0px));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10001;
+  pointer-events: none;
+  max-width: calc(100vw - 2rem);
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(42, 36, 30, 0.72);
+  color: #fff;
+  font: 500 0.78rem/1.3 'Heebo', sans-serif;
+  letter-spacing: 0.02em;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}

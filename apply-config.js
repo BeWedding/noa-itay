@@ -209,4 +209,14 @@ const WeddingDates = (function () {
 
   const env = document.querySelector('.envelope');
   if (env && C.texts && C.texts.envelopeCta) env.setAttribute('aria-label', C.texts.envelopeCta);
+
+  /* Optional notice pinned to the top of every screen, e.g. for a sales demo:
+     notice: 'הזמנה לדוגמה · לתצוגה בלבד'. Real events leave it out. */
+  if (C.notice) {
+    const n = document.createElement('div');
+    n.className = 'page-notice';
+    n.setAttribute('role', 'note');
+    n.textContent = C.notice;
+    document.body.appendChild(n);
+  }
 })();

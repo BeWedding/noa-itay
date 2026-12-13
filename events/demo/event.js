@@ -12,7 +12,7 @@
 
 const WEDDING_CONFIG = {
   // Bump after re-running make-event-assets.py.txt, so phones fetch the new seal.
-  assetsVersion: 1,
+  assetsVersion: 2,
 
   /* ── Couple ─────────────────────────────────────── */
   bride: {
@@ -81,11 +81,16 @@ const WEDDING_CONFIG = {
        title        "<coupleDisplayShort> — הזמנה לחתונה"
        description  "הזמנה לחתונה של <bride.fullName> ו<groom.fullName> — 24.02.2027"
        share.description (WhatsApp)  "<headline> 24.02.2027 · <venue name>, <city>" */
-  // meta: { title: '…', description: '…' },
-  share: {
-    headline: 'אנחנו מתחתנים!',   // also printed on og-card.jpg
-    // description: '…',
+  meta: {
+    title: 'נועה ואיתי — הזמנה לדוגמה',
+    description: 'דוגמה להזמנת חתונה דיגיטלית, לתצוגה בלבד. הזוג, המקום והפרטים בדויים.',
   },
+  share: {
+    headline: 'הזמנה לדוגמה',   // also printed on og-card.jpg
+    description: 'דוגמה להזמנת חתונה דיגיטלית · לתצוגה בלבד',
+  },
+  // Shown pinned at the top of every screen. Only for the demo; real events leave it out.
+  notice: 'הזמנה לדוגמה · לתצוגה בלבד · הפרטים בדויים',
   // Seal letters (make-event-assets.py.txt). Default: first letter of the bride (right) and groom (left).
   // monogram: { right: 'א', left: 'א' },
 
