@@ -211,12 +211,24 @@ const WeddingDates = (function () {
   if (env && C.texts && C.texts.envelopeCta) env.setAttribute('aria-label', C.texts.envelopeCta);
 
   /* Optional notice pinned to the top of every screen, e.g. for a sales demo:
-     notice: 'הזמנה לדוגמה · לתצוגה בלבד'. Real events leave it out. */
-  if (C.notice) {
+     notice: 'הזמנה לדוגמה · לתצוגה בלבד'. Real events leave it out.
+     copyright: optional second, smaller line, e.g. '© BeWedding · כל הזכויות שמורות'. */
+  if (C.notice || C.copyright) {
     const n = document.createElement('div');
     n.className = 'page-notice';
     n.setAttribute('role', 'note');
-    n.textContent = C.notice;
+    if (C.notice) {
+      const t = document.createElement('span');
+      t.className = 'page-notice__text';
+      t.textContent = C.notice;
+      n.appendChild(t);
+    }
+    if (C.copyright) {
+      const c = document.createElement('span');
+      c.className = 'page-notice__copy';
+      c.textContent = C.copyright;
+      n.appendChild(c);
+    }
     document.body.appendChild(n);
   }
 })();

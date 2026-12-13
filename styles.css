@@ -1700,7 +1700,7 @@ html body #rsvp-section .demo-notice { background: rgba(243,238,229,.94); border
   pointer-events: none;
   max-width: calc(100vw - 2rem);
   padding: 0.3rem 0.9rem;
-  border-radius: 999px;
+  border-radius: 1rem;
   background: rgba(42, 36, 30, 0.72);
   color: #fff;
   font: 500 0.78rem/1.3 'Heebo', sans-serif;
@@ -1711,4 +1711,15 @@ html body #rsvp-section .demo-notice { background: rgba(243,238,229,.94); border
   text-overflow: ellipsis;
   -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
+}
+.page-notice__text,
+.page-notice__copy {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.page-notice__copy {
+  font-size: 0.64rem;
+  font-weight: 400;
+  opacity: 0.8;
 }

@@ -91,6 +91,7 @@ const WEDDING_CONFIG = {
   },
   // Shown pinned at the top of every screen. Only for the demo; real events leave it out.
   notice: 'הזמנה לדוגמה · לתצוגה בלבד · הפרטים בדויים',
+  copyright: '© BeWedding · כל הזכויות שמורות',
   // Seal letters (make-event-assets.py.txt). Default: first letter of the bride (right) and groom (left).
   // monogram: { right: 'א', left: 'א' },
 
