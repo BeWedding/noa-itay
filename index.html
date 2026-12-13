@@ -1,0 +1,397 @@
+﻿<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="description" content="הזמנה לחתונה של נועה כהן ואיתי לוי — 17.06.2027">
+  <meta name="theme-color" content="#DCD2C1">
+  <title>נועה ואיתי — הזמנה לחתונה</title>
+  <!-- Title and description come from the event file (apply-config.js at runtime).
+       The og:* fields stay empty here: tools/build-event.py.txt writes them per event,
+       because WhatsApp reads only the static HTML and needs absolute addresses. -->
+
+  <!-- Link preview (WhatsApp, social apps) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:url" content="https://bewedding.github.io/noa-itay/">
+  <meta property="og:title" content="נועה ואיתי — הזמנה לחתונה">
+  <meta property="og:description" content="אנחנו מתחתנים! 17.06.2027 · אולם הדוגמה, תל אביב">
+  <meta property="og:image" content="https://bewedding.github.io/noa-itay/events/demo/og-card.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="נועה ואיתי — הזמנה לחתונה">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700;900&family=Heebo:wght@300;400;500;700;900&family=Anton&family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
+
+  <!-- Icons point at the event's own seal (set by apply-config.js) -->
+  <link rel="icon" type="image/png" href="events/demo/wax-seal.png?v=289418e4ee">
+  <link rel="apple-touch-icon" href="events/demo/wax-seal.png?v=289418e4ee">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=027aec9d26">
+</head>
+<body>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       LOADING SCREEN
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <div id="loading-screen" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-ornament"></div>
+      <p class="loader-text">טוענים את ההזמנה...</p>
+    </div>
+  </div>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       1. ENVELOPE
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <section id="envelope-section" aria-label="מעטפת הזמנה">
+    <div class="envelope-wrapper">
+      <header class="env-head">
+        <p class="envelope-blessing" data-text="envelopeBlessing"></p>
+        <p class="env-names"><span data-fill="bride-first"></span> <span class="env-amp">&amp;</span> <span data-fill="groom-first"></span></p>
+        <p class="env-date" dir="ltr" data-fill="date-dotted"></p>
+      </header>
+
+      <div class="envelope" role="button" tabindex="0" aria-label="געו לפתיחת ההזמנה">
+        <!-- Depth: floor shadow, back panel and the paper's edges -->
+        <div class="env-shadow" aria-hidden="true"></div>
+        <div class="env-back" aria-hidden="true"></div>
+        <div class="env-edge env-edge-l" aria-hidden="true"></div>
+        <div class="env-edge env-edge-r" aria-hidden="true"></div>
+        <div class="env-edge env-edge-b" aria-hidden="true"></div>
+        <div class="envelope-body"></div>
+
+        <!-- Light inside the envelope: it wakes as the flap opens -->
+        <div class="env-shine" aria-hidden="true"></div>
+
+        <!-- Front pocket and the shadow of the closed flap: rendered paper -->
+        <img class="env-pocket" src="assets/env-pocket.webp?v=474967104b" alt="" draggable="false">
+        <img class="env-flapshadow" src="assets/env-flap-shadow.webp?v=f51c134039" alt="" draggable="false">
+
+        <!-- Top flap, in two hinged parts so the paper bends as it lifts -->
+        <div class="envelope-flap" aria-hidden="true">
+          <div class="flap-root"><span class="flap-face flap-out"></span><span class="flap-face flap-in"></span></div>
+          <div class="flap-tip"><span class="flap-face flap-out"></span><span class="flap-face flap-in"></span>
+            <!-- Wax seal: pressed onto the tip, it travels with the flap -->
+            <div class="wax-seal"><img class="seal-img" alt="" draggable="false"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- The beam that rises out of the envelope and turns everything white -->
+    <div class="env-light" aria-hidden="true">
+      <div class="env-rays"></div>
+      <div class="env-beam"></div>
+      <div class="env-bloom"></div>
+      <div class="env-white"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       2+3. HERO + INVITATION — unified illustrated scene
+       ═══════════════════════════════════════════════════ -->
+  <section id="hero-invitation-scene" aria-label="שער ההזמנה">
+
+    <!-- Container holding the asset + the text overlay -->
+    <div class="scene-asset-container">
+      <!-- Names overlay — absolutely positioned to center of the arch -->
+      <div class="hero-text-positioner">
+        <div class="hero-text" data-animate>
+          <p class="hero-souls" data-text="heroSouls"></p>
+          <p class="hero-story" data-text="heroStory"></p>
+          <div class="hero-names">
+            <h1 class="hero-bride" data-text="bride.fullName"></h1>
+            <span class="hero-ampersand">&</span>
+            <h1 class="hero-groom" data-text="groom.fullName"></h1>
+          </div>
+          <p class="hero-date" data-fill="date-dotted" dir="ltr"></p>
+          <!-- Scroll indicator -->
+          <div class="scroll-indicator">
+            <span data-text="heroScroll"></span>
+            <div class="scroll-indicator-arrow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+  </section>
+
+  <!-- old invitation-section removed — merged above -->
+
+  <!-- â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• 
+       4. COUNTDOWN
+       â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â• â•  -->
+  <section id="countdown-section">
+    <div class="section-content invite-content">
+      <!-- Couple photos: filled from photos[] in the event file; stays hidden without photos -->
+      <div class="couple-photos" data-fill="photos" hidden></div>
+      <h2 class="invitation-title" data-text="invitationTitle"></h2>
+      <p class="invitation-body" data-text="invitationBody"></p>
+
+      <div class="parents" data-fill="parents"></div>
+
+      <!-- A calm countdown: plain figures, no motion -->
+      <div class="cdx" role="timer" aria-live="off" aria-label="ספירה לאחור עד החתונה">
+        <div class="cdx-item"><span class="cdx-num" id="cd-days">000</span><span class="cdx-label">ימים</span></div>
+        <div class="cdx-item"><span class="cdx-num" id="cd-hours">00</span><span class="cdx-label">שעות</span></div>
+        <div class="cdx-item"><span class="cdx-num" id="cd-minutes">00</span><span class="cdx-label">דקות</span></div>
+        <div class="cdx-item"><span class="cdx-num" id="cd-seconds">00</span><span class="cdx-label">שניות</span></div>
+      </div>
+      <div class="calendar-actions">
+        <button class="btn btn-outline calendar-btn" id="calendar-btn" aria-haspopup="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+            <line x1="16" y1="2" x2="16" y2="6"/>
+            <line x1="8" y1="2" x2="8" y2="6"/>
+            <line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+          <span>הוסיפו ליומן</span>
+        </button>
+        <!-- Calendar dropdown (hidden by default) -->
+        <div class="calendar-dropdown hidden" id="calendar-dropdown">
+          <a href="#" class="calendar-option" id="cal-google" target="_blank" rel="noopener">
+            Google Calendar
+          </a>
+          <a href="#" class="calendar-option" id="cal-ics" download="wedding.ics">
+            Apple / Outlook (.ics)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       5. TIMELINE
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       6. VENUE & GEESE
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <section id="venue-section" data-animate>
+    <div class="section-content">
+      <p class="sec-kicker" dir="ltr">THE EVENING</p>
+      <h2 class="section-title" data-text="venueTitle"></h2>
+      <p class="venue-name" data-fill="venue-line"></p>
+
+      <ol class="evening" aria-label="מהלך האירוע" data-fill="schedule"></ol>
+
+      <!-- Venue picture (optional, venue.image in the event file); hidden without one.
+           venue.geeseVideo adds the keyed geese animation drawn for that picture. -->
+      <div class="shared-garden-container" aria-hidden="true" data-animate data-fill="venue-image" hidden>
+        <img alt="" class="garden-image">
+        <div class="garden-lights" aria-hidden="true"></div>
+        
+        <!-- Hidden video source for the geese animation -->
+        <video id="geese-video" muted playsinline loop style="position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none;"></video>
+        
+        <!-- Canvas where we will draw the video and remove the green screen -->
+        <canvas id="geese-canvas" class="geese-canvas"></canvas>
+      </div>
+
+      <!-- Navigation buttons -->
+      <div class="venue-nav-buttons">
+        <a href="#" class="btn btn-burgundy venue-btn" id="btn-waze" target="_blank" rel="noopener" aria-label="ניווט עם Waze">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.54 6.63C19.69 4.04 17.14 2 13.97 2c-3.89 0-7.06 2.87-7.06 6.38 0 .81.15 1.58.42 2.3C4.55 11.18 2 13.61 2 16.3 2 18.92 4.41 21 7.29 21c1.52 0 2.94-.56 4.03-1.5.31.03.63.05.96.05 4.42 0 8.01-3.15 8.01-7.03 0-2.34-1.28-4.39-3.21-5.64-.13-.1.34-.78-.54-.25zM8.5 12a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm5 0a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm3 3.5c-1.5 1.5-3.5 2-5.5 2s-4-.5-5.5-2"/>
+          </svg>
+          <span>Waze</span>
+        </a>
+        <a href="#" class="btn btn-green venue-btn" id="btn-gmaps" target="_blank" rel="noopener" aria-label="ניווט עם Google Maps">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/>
+          </svg>
+          <span>Google Maps</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       7. RSVP
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <section id="rsvp-section" data-animate>
+    <div class="section-content">
+      <p class="sec-kicker" dir="ltr">R · S · V · P</p>
+      <h2 class="section-title" data-text="rsvpTitle"></h2>
+      <p class="section-subtitle" data-text="rsvpSubtitle"></p>
+
+      <!-- RSVP demo notice (shown when backend not connected) -->
+      <div class="demo-notice hidden" id="demo-notice">
+        <p>הטופס במצב דמו: התשובות עדיין לא נשמרות.</p>
+      </div>
+
+      <div class="rsvp-card">
+        <img class="rsvp-seal" alt="" draggable="false">
+
+        <div class="rsvp-head">
+          <p class="rsvp-eyebrow">כרטיס אישור הגעה</p>
+          <p class="rsvp-event"><span dir="ltr" data-fill="date-dotted"></span><i></i><span data-fill="day-of-week"></span><i></i><span data-fill="venue-short"></span></p>
+          <div class="rsvp-divider" aria-hidden="true"><b></b></div>
+        </div>
+
+        <form id="rsvp-form" novalidate>
+          <!-- Attending: the first and biggest decision -->
+          <fieldset class="rsvp-block" id="attend-block" aria-describedby="err-attending">
+            <legend>האם תגיעו?</legend>
+            <div class="choices">
+              <label class="choice">
+                <input type="radio" name="attending" value="yes" required>
+                <span class="choice-face">
+                  <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 8h10l-1.5 12a4.5 4.5 0 0 1-9 .6L13 8zM18 25v13M12 39h12M35 8H25l1.5 12a4.5 4.5 0 0 0 9 .6L35 8zM30 25v13M24 39h12M24 3v3"/></svg>
+                  <strong>מגיעים</strong>
+                  <small>בשמחה גדולה</small>
+                </span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="attending" value="no" required>
+                <span class="choice-face">
+                  <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14h36v24H6zM6 15l18 14 18-14M24 25c-6-4-7-6.500-7-8.500a3.700 3.700 0 0 1 7-1.700 3.700 3.700 0 0 1 7 1.700c0 2-1 4.500-7 8.500z"/></svg>
+                  <strong>לא מגיעים</strong>
+                  <small>נברך מרחוק</small>
+                </span>
+              </label>
+            </div>
+            <p class="field-error" id="err-attending" role="alert"></p>
+          </fieldset>
+
+          <div class="rsvp-block">
+            <div class="field">
+              <input type="text" id="rsvp-name" name="name" required minlength="2" autocomplete="name" placeholder=" " aria-describedby="err-name">
+              <label for="rsvp-name">שם מלא</label>
+              <span class="field-ok" aria-hidden="true"></span>
+            </div>
+            <p class="field-error" id="err-name" role="alert"></p>
+          </div>
+
+          <div class="rsvp-block">
+            <div class="field">
+              <input type="tel" id="rsvp-phone" name="phone" required autocomplete="tel" inputmode="tel" dir="ltr" placeholder=" " aria-describedby="err-phone">
+              <label for="rsvp-phone">מספר טלפון</label>
+              <span class="field-ok" aria-hidden="true"></span>
+            </div>
+            <p class="field-error" id="err-phone" role="alert"></p>
+          </div>
+
+          <!-- Shown only when attending -->
+          <div class="rsvp-more" id="guests-group" inert>
+            <div class="rsvp-more-inner">
+              <div class="rsvp-block guests">
+                <label for="rsvp-guests"><strong>כמה תהיו?</strong><small>כולל אתכם</small></label>
+                <div class="stepper" dir="ltr">
+                  <button type="button" class="step" data-step="-1" aria-label="פחות אורח אחד">−</button>
+                  <input type="number" id="rsvp-guests" name="guests" min="1" max="20" value="1" inputmode="numeric">
+                  <button type="button" class="step" data-step="1" aria-label="עוד אורח אחד">+</button>
+                </div>
+              </div>
+              <div class="rsvp-block">
+                <p class="chips-title" id="diet-title">העדפות במנות</p>
+                <div class="chips" role="group" aria-labelledby="diet-title" data-fill="diet"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rsvp-block">
+            <div class="field field-area">
+              <textarea id="rsvp-notes" name="notes" rows="3" maxlength="300" placeholder=" "></textarea>
+              <label for="rsvp-notes">כמה מילים לזוג (לא חובה)</label>
+            </div>
+          </div>
+
+          <button type="submit" id="rsvp-submit">
+            <span class="btn-text">שליחת אישור</span>
+            <span class="btn-spinner hidden" aria-hidden="true"></span>
+          </button>
+        </form>
+
+        <!-- Success message -->
+        <div class="rsvp-message rsvp-success hidden" id="rsvp-success" tabindex="-1">
+          <div class="success-mark" aria-hidden="true">
+            <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="36"/><path d="M24 41l11 11 22-23"/></svg>
+          </div>
+          <h3 id="success-title"></h3>
+          <p id="success-text"></p>
+          <dl class="success-summary" id="success-summary"></dl>
+          <div class="success-actions" id="success-actions">
+            <a class="success-btn" id="success-cal" href="#" target="_blank" rel="noopener">הוסיפו ליומן</a>
+            <a class="success-btn" id="success-waze" href="#" target="_blank" rel="noopener">ניווט ב-Waze</a>
+          </div>
+          <button type="button" class="link-btn" id="rsvp-edit">לעדכון התשובה</button>
+          <p class="success-demo hidden" id="success-demo">מצב דמו: התשובה לא נשמרה בפועל.</p>
+        </div>
+
+        <!-- Error message -->
+        <div class="rsvp-message rsvp-error hidden" id="rsvp-error" role="alert">
+          <p>אופס, משהו השתבש. הפרטים שמילאתם נשמרו בטופס.</p>
+          <button type="button" class="link-btn" id="rsvp-retry">סגירה</button>
+        </div>
+      </div>
+
+      <!-- Gift: shown only when config.gift has a phone or a link -->
+      <div class="gift hidden" id="gift">
+        <p class="gift-title">רוצים לשמח אותנו גם במתנה?</p>
+        <p class="gift-text">אפשר להעביר בקלות בביט או בפייבוקס</p>
+        <div class="gift-buttons">
+          <a class="gift-btn gift-bit hidden" id="gift-bit" href="#" target="_blank" rel="noopener">ביט</a>
+          <a class="gift-btn gift-paybox hidden" id="gift-paybox" href="#" target="_blank" rel="noopener">פייבוקס</a>
+        </div>
+        <button type="button" class="gift-phone hidden" id="gift-phone" aria-label="העתקת מספר הטלפון"><span id="gift-phone-num" dir="ltr"></span><small id="gift-phone-hint">העתקה</small></button>
+      </div>
+
+      <div class="signoff">
+        <p class="footer-message" data-text="footerMessage"></p>
+        <p class="footer-names" data-fill="couple-short"></p>
+        <p class="footer-date" dir="ltr" data-fill="date-dotted"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       8. FOOTER
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       QUICK NAVIGATION (fixed, appears after envelope)
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <nav id="quick-nav" class="hidden" aria-label="ניווט מהיר">
+    <a href="#rsvp-section" class="qnav-btn" aria-label="אישור הגעה">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+        <polyline points="22 4 12 14.01 9 11.01"/>
+      </svg>
+      <span>אישור הגעה</span>
+    </a>
+    <a href="#venue-section" class="qnav-btn" aria-label="ניווט למקום">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+        <circle cx="12" cy="9" r="2.5"/>
+      </svg>
+      <span>ניווט</span>
+    </a>
+  </nav>
+
+  <!-- Scripts -->
+  <!-- The event file: swap this path to show a different couple -->
+  <script src="events/demo/event.js?v=a418a5760a"></script>
+  <script src="apply-config.js?v=1c65b3c088"></script>
+  <script src="envelope3d.js?v=6d2720f7f7"></script>
+  <script src="app.js?v=36848a1209"></script>
+  <script src="birds.js?v=6bbe9bdbcf"></script>
+  <script src="stations.js?v=61df884e38"></script>
+  <!-- Remotion animation layers (source: remotion-src/, build: npm run build) -->
+  <script src="assets/remotion-player.js?v=0eda4736a2"></script>
+</body>
+</html>
